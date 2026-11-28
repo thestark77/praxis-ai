@@ -35,8 +35,8 @@ Examples:
 
 Default Claude Code semantic-match auto-routing. The skill matches when its
 description aligns with the user's intent. Used by all standard utility
-skills (branch-pr, comment-writer, e2e-forge, judgment-day, sdd-* phases,
-etc.).
+skills (branch-pr, comment-writer, e2e-forge, judgment-day,
+work-unit-commits, etc.).
 
 ## Conflict resolution
 

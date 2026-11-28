@@ -25,8 +25,8 @@ primary enforcement mechanism, not a coincidence.
 - Gentle-ai's persona block. The user owns persona; praxis-ai is silent.
 - Gentle-ai's engram protocol. Untouched; praxis-ai uses the same memory
   layer additively.
-- Gentle-ai's SDD orchestrator instructions. Untouched; praxis-ai defers to
-  SDD for the F1 and F2 ceremony once the user has approved entering them.
+- Gentle-ai's ODD orchestrator instructions. Untouched; praxis-ai defers to
+  ODD for the F1 and F2 work once the user has approved entering them.
 - Gentle-ai's marker contract (`<!-- gentle-ai:* -->`). Praxis-ai uses its
   own markers (`<!-- praxis:start -->` / `<!-- praxis:end -->`) and never
   modifies gentle-ai's.
@@ -35,9 +35,9 @@ primary enforcement mechanism, not a coincidence.
 
 If gentle-ai is not installed, praxis-ai operates in degraded standalone
 mode: the firewall, lifted skills (when invoked explicitly), telemetry, and
-precedence rules still function. The SDD lifecycle and Strict TDD
-enforcement are unavailable; phases F1 and F2 collapse into informal
-planning + execution without the SDD scaffolding.
+precedence rules still function. The ODD workflow and its test-first
+policy are unavailable; phases F1 and F2 collapse into informal
+planning + execution without the ODD feature document.
 
 ## Praxis-ai — Preset: balanced (default)
 
@@ -47,7 +47,7 @@ autonomy:
 - **F0 Inquiry**: high interaction. Sprint-mode classifier may collapse F0
   into a 30-second intent-confirm for trivial tasks. For non-trivial
   tasks, `grill-with-docs` is suggested.
-- **F1 Plan**: structured artefact via SDD. The plan must be approved
+- **F1 Plan**: written artefact via ODD. The plan must be approved
   before execution.
 - **F2 Execute**: high autonomy. No per-step approval. Strict TDD when
   active. Retry cap and spec-diff critic apply.

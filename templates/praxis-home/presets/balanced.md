@@ -6,7 +6,7 @@ sprint-mode classifier from `phase-flow.md` enabled.
 - **F0 Inquiry**: high interaction. Trivial tasks collapse to a 30-second
   intent-confirm; non-trivial ones get a `grill-with-docs` offer
   (NON-TRIVIAL if ≥2 signals are detected from the lists in `phase-flow.md`).
-- **F1 Plan**: structured artefact via SDD, approved before execution.
+- **F1 Plan**: written artefact via ODD, approved before execution.
 - **F2 Execute**: high autonomy, no per-step approval, Strict TDD when
   active; retry cap and spec-diff critic apply.
 - **F3 Review**: human gate; the user reviews the diff before merge.

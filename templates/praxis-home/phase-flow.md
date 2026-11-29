@@ -12,8 +12,9 @@ F0 Inquiry  →  F1 Plan  →  F2 Execute  →  F3 Review
 
 - **F0 Inquiry** — surface ambiguities, optionally invoke `grill-with-docs`,
   build or update `CONTEXT.md`.
-- **F1 Plan** — structured artefact via SDD (explore → propose → spec →
-  design → tasks). The plan must be approved before execution.
+- **F1 Plan** — written artefact via ODD (explore → size the task → for
+  large work, the feature document `odd/tasks/<feature>.md` with specs and
+  tasks). The plan must be approved before execution.
 - **F2 Execute** — autonomous implementation, leans on Strict TDD when
   available. No per-step approval; safety enforced by retry caps and the
   spec-diff critic below.
@@ -53,7 +54,7 @@ NON-TRIVIAL — any one of these demands a `grill-with-docs` offer:
 1. Brief one-line confirmation containing the exact change.
 2. Wait for y/n.
 3. Execute the edit directly.
-4. Do not run sdd-* skills.
+4. Do not create an ODD feature document or planning artefacts.
 5. Do not mention phases or skill machinery in the user-facing reply.
 
 ### If NON-TRIVIAL
@@ -63,7 +64,8 @@ NON-TRIVIAL — any one of these demands a `grill-with-docs` offer:
 2. Ask explicitly in the user's language: "¿Arrancamos con
    `/grill-with-docs`?" or the English equivalent, with options:
    y / n / proceed-with-assumptions.
-3. Do NOT begin coding and do NOT run `sdd-explore` until the user answers.
+3. Do NOT begin coding and do NOT start exploring for a plan until the user
+   answers.
 
 ## F2 safety rails
 
@@ -78,6 +80,5 @@ Within F2 execution:
 ## Phase pruning (context budget)
 
 When entering F2, the orchestrator unloads F0 / F1 skills from the active
-toolset to recover context budget: `grill-with-docs`, `sdd-explore`,
-`sdd-propose`. Skills relevant to F2 (sdd-apply, diagnose, branch-pr,
-work-unit-commits, etc.) remain active.
+toolset to recover context budget, such as `grill-with-docs`. Skills
+relevant to F2 (diagnose, branch-pr, work-unit-commits, etc.) remain active.

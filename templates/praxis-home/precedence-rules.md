@@ -9,8 +9,8 @@ When praxis-ai instructions conflict with other CLAUDE.md instructions
 - **Praxis-ai governs**: task startup, safety boundary (the firewall), phase
   classification (trivial vs non-trivial), backward transitions, context
   budget warnings, local telemetry.
-- **Gentle-ai governs**: SDD lifecycle inside the plan (explore → propose →
-  spec → design → tasks → apply → verify → archive), Strict TDD enforcement,
+- **Gentle-ai governs**: the ODD workflow inside the plan (explore → size →
+  feature document → implement task by task → verify), test-first policy,
   Engram protocol, skill-registry compact-rule injection, sub-agent
   delegation.
 
@@ -23,7 +23,7 @@ explicit confirmation; gentle-ai cannot.
 
 ## Boundaries
 
-Praxis-ai never modifies gentle-ai's persona block, engram protocol, SDD
+Praxis-ai never modifies gentle-ai's persona block, engram protocol, ODD
 orchestrator instructions, or `<!-- gentle-ai:* -->` markers. Why the praxis
 block is placed last, standalone mode without gentle-ai, and the full
 boundary list: skill `praxis-overlay-reference`.

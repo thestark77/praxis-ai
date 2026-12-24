@@ -23,6 +23,8 @@ on:
 
 jobs:
   publish:
+    # GitHub-hosted on purpose, not CI_RUNNER: npm accepts --provenance only
+    # from a GitHub-hosted runner.
     runs-on: ubuntu-latest
     permissions:
       contents: read
